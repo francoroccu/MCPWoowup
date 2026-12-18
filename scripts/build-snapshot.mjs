@@ -97,7 +97,7 @@ for (const c of campaigns) {
   if (a) a.campaigns++;
 }
 
-const SCOPE = `${accounts.length} cuentas (todas las de WoowUp) · métricas ene–dic 2026 (nov completo; dic parcial al 17/12) · detalle de campañas: octubre 2026 en todas las marcas (top 12 por revenue)`;
+const SCOPE = `${accounts.length} cuentas (todas las de WoowUp) · métricas ene–dic 2026 (nov completo; dic parcial al 18/12) · detalle de campañas: octubre 2026 en todas las marcas (top 12 por revenue)`;
 const snapshot = {
   generatedAt: new Date().toISOString(),
   source: "MCP de WoowUp (get_campaigns_stats y list_campaigns, filter_by=activity)",
